@@ -1,0 +1,5 @@
+interface:
+  display_name: "Computer Use"
+  short_description: "Accurate desktop control with verification."
+  default_prompt: "Use $computer-use to inspect the desktop, target UI elements accurately, and verify each action."
+

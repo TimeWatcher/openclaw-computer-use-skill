@@ -1,0 +1,23 @@
+[project]
+name = "computer-use-skill"
+version = "0.1.0"
+description = "Accurate desktop interaction helpers for OpenClaw."
+requires-python = ">=3.12"
+dependencies = [
+  "mss",
+  "numpy",
+  "opencv-python",
+  "pillow",
+  "pyautogui",
+  "pygetwindow",
+  "pyperclip",
+  "pywinauto",
+  "rapidfuzz",
+  "requests",
+  "screeninfo",
+  "uiautomation",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
